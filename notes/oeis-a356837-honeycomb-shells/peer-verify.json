@@ -1,0 +1,48 @@
+{
+  "zip_sha256": "1f5d641837c6f2924afaf7d112326f02f4e6df1523d69eabfd3f8ed83fa8aa4d",
+  "dump_entry": "honeycombs/dumps/353h.txt",
+  "dump_sha256": "a44181f2459a2f1c82c50f74fb29979fbe74093c38b37f21b0fb0f37a9aa126e",
+  "states": 569,
+  "root": 568,
+  "child_port_count": 6389,
+  "each_state_port_count": 20,
+  "parent_port_counts_checked": true,
+  "first_10_shell_sizes": [
+    1,
+    20,
+    260,
+    3212,
+    39470,
+    484760,
+    5953532,
+    73117640,
+    897985850,
+    11028509072
+  ],
+  "denominator_coefficients": [
+    1,
+    -13,
+    11,
+    -29,
+    29,
+    -11,
+    13,
+    -1
+  ],
+  "numerator_coefficients": [
+    1,
+    7,
+    11,
+    23,
+    23,
+    11,
+    7,
+    1
+  ],
+  "depth_8_scalar_residual": 0,
+  "depth_8_nonzero_state_residuals": 10,
+  "depth_9_nonzero_state_residuals": 0,
+  "depth_9_all_569_state_residuals_zero": true,
+  "induction": "For n>=9, R[n+1]=R[n]*M; R[9]=0 implies all later R[n]=0. The separate scalar check at n=8 closes the first recurrence index.",
+  "scope": "Exact all-depth recurrence and rational generating function for the published child automaton. Honeycomb correspondence uses Celinska-Kopczynska--Kopczynski (2022), sections 2 and 4 and Appendix B Table 2; not independently re-proved by this arithmetic script."
+}
