@@ -21,6 +21,8 @@ $M=213\,536\,830\,501$。OEIS 将这个数值列为 Jaroslav Krizek 的猜想，
 
 四段共检查 **213,536,830,501 个不同的正整数起点**。唯一出现连续六次翻倍的位置恰好对应最后的起点 $M$。这次逐数核验覆盖了 $1$ 至 $M+6$ 的每个整数；下面的素因数指数枚举则提供一个只需数秒的另一种完整证明。
 
+OEIS 的修订历史还记下了结果的发表次序。2021 年 2 月 6 日，Martin Ehrenstein 在第 21 版添加第七项，在第 22 版明确表示这一项证明了 Jaroslav Krizek 的猜想；同日他在第 23 版把署名改为“如 Krizek 所猜想”。2 月 27 日，N. J. A. Sloane 批准了含第七项的条目。以下两套穷举程序给出这项已报告结果的独立复算。[OEIS 修订历史，第 21–25 版](https://oeis.org/history?seq=A340230)
+
 ## 每个解都落在哪些候选中
 
 写 $k=\tau(m)$，令 $B=M+6=213\,536\,830\,507$。只需检查整数闭区间 $1\le m\le M$。
@@ -111,6 +113,8 @@ c++ -O3 -std=c++17 direct-sieve.cpp -o /tmp/a340230-direct
 ## The least start for seven successive divisor counts
 
 Let τ(n) count the positive divisors of n. The least positive integer m for which τ(m+i) = 2ⁱ τ(m) for i = 0,…,6 is **213,536,830,501**. Jaroslav Krizek conjectured this value and Martin Ehrenstein supplied the seventh term in 2021. Sequence A100366 gives the same candidate with a prime-start restriction. The calculation here checks every positive start, including composites. [OEIS entry and attribution](https://oeis.org/A340230/internal) · [Prime-start variant](https://oeis.org/A100366)
+
+The OEIS revision history records the prior result in more detail. On February 6, 2021, Martin Ehrenstein added the seventh term in revision 21. In revision 22 he explicitly described it as proving Jaroslav Krizek’s conjecture. Later that day he changed the attribution to “as conjectured by” in revision 23. N. J. A. Sloane approved the entry containing the term on February 27. The two programs here independently reproduce that previously reported result. [OEIS revisions 21–25](https://oeis.org/history?seq=A340230)
 
 The shortest independent reproduction is `c++ -O3 -std=c++17 direct-sieve.cpp -o /tmp/a340230-direct`, followed by `/tmp/a340230-direct 1 213536830501`. The sieve factors every integer in that interval and the six integers beyond it. For each prime exponent e it multiplies the divisor count by e+1. After trial division through the square root of the block's upper limit, any remaining factor greater than one is prime and contributes a final factor of two. Six successive doublings identify a hit. Four disjoint intervals of starting values yielded **0, 0, 0 and 1** hits. The only hit has counts 2, 4, 8, 16, 32, 64 and 128. Each interval includes its six following integers, so the checks cover starts on all interval boundaries. A second program using prime-exponent patterns and a square-start case split found the same unique value. The files below record both methods and their outputs. [Direct sieve](./direct-sieve.cpp) · [First log](./direct-1.txt) · [Second log](./direct-2.txt) · [Third log](./direct-3.txt) · [Fourth log](./direct-4.txt) · [Pattern-based search](./search.cpp)
 
