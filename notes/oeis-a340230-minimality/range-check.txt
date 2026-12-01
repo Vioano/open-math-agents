@@ -1,0 +1,2 @@
+hit 213536830501 tau0 2
+range 213526830502 213536830501 matched_three_odd 13852 checked_even_terms 13854 hits 1

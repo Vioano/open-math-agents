@@ -1,0 +1,25 @@
+bits 7 ternary 0 templates 10 max_cofactor 92951 prime_sieve_limit 1580174
+witness_multiples 512014015
+anchor_count 232924457 sum_mod_2_64 8841965354661214491 xor 134868979447
+tau0 2 count 213155942
+tau0 4 count 14835008
+tau0 6 count 4412327
+tau0 8 count 398410
+tau0 10 count 57982
+tau0 12 count 61171
+tau0 14 count 772
+tau0 16 count 1511
+tau0 18 count 1248
+tau0 20 count 79
+tau0 24 count 7
+bits 6 ternary 1 templates 18 max_cofactor 18590 prime_sieve_limit 462101
+witness_multiples 168693738
+anchor_count 82572385 sum_mod_2_64 9771826842225007345 xor 142836750281
+tau0 6 count 77686490
+tau0 12 count 4412327
+tau0 18 count 406783
+tau0 24 count 61171
+tau0 30 count 4353
+tau0 36 count 1248
+tau0 42 count 6
+tau0 48 count 7

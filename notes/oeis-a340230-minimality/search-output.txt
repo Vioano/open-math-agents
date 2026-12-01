@@ -1,0 +1,35 @@
+limit 213536830501 patterns 134 prime_sieve_limit 1580174
+hit 213536830501 tau0 2
+patterns_done 16/134 anchors 289725761 elapsed_seconds 5.49167
+patterns_done 32/134 anchors 300133072 elapsed_seconds 5.66314
+patterns_done 48/134 anchors 300198373 elapsed_seconds 5.664
+patterns_done 64/134 anchors 306991803 elapsed_seconds 5.85892
+patterns_done 80/134 anchors 310730823 elapsed_seconds 5.92811
+patterns_done 96/134 anchors 310992508 elapsed_seconds 5.9326
+patterns_done 112/134 anchors 311000351 elapsed_seconds 5.93288
+patterns_done 128/134 anchors 311021381 elapsed_seconds 5.93349
+patterns_done 134/134 anchors 311022089 elapsed_seconds 5.93351
+squares 462100 odd_anchors 311022089 odd_starts 232924457 even_starts 82572385
+odd_anchor_summary sum_mod_2_64 8841965354661214491 xor 134868979447
+tau0 2 count 213155942
+tau0 4 count 14835008
+tau0 6 count 4412327
+tau0 8 count 398410
+tau0 10 count 57982
+tau0 12 count 61171
+tau0 14 count 772
+tau0 16 count 1511
+tau0 18 count 1248
+tau0 20 count 79
+tau0 24 count 7
+even_anchor_summary sum_mod_2_64 9771826842225007345 xor 142836750281
+tau0 6 count 77686490
+tau0 12 count 4412327
+tau0 18 count 406783
+tau0 24 count 61171
+tau0 30 count 4353
+tau0 36 count 1248
+tau0 42 count 6
+tau0 48 count 7
+passed 144619784 1236813 18882 2421 663 53 1
+all_hits 213536830501
