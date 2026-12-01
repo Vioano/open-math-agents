@@ -1,0 +1,65 @@
+{
+  "result": "passed",
+  "scope": "All port-labelled path counts in the published geodesic-tree transition table. The identification with geometric honeycomb cells is imported from the cited paper, outside the Lean development.",
+  "lean": "4.33.1",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "source_archive_sha256": "1f5d641837c6f2924afaf7d112326f02f4e6df1523d69eabfd3f8ed83fa8aa4d",
+  "dump_sha256": "a44181f2459a2f1c82c50f74fb29979fbe74093c38b37f21b0fb0f37a9aa126e",
+  "clean_build": {
+    "modules": [
+      "HoneycombData",
+      "HoneycombModel",
+      "HoneycombCertificate",
+      "Honeycomb",
+      "WuSeries",
+      "HoneycombPaths",
+      "HoneycombSeries"
+    ],
+    "flags": [
+      "-j1",
+      "-DElab.async=false",
+      "-DautoImplicit=false"
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "exit_code": 0,
+    "wall_seconds": 79.18,
+    "peak_rss_bytes": 3052503040
+  },
+  "inputs_sha256": {
+    "HoneycombData.lean": "173bb08d556f348e99c2b95bd13f9027031a9164c8d4a17a3205ed4545a3e5d8",
+    "HoneycombModel.lean": "02803bf271c827b53f18e82b106245c8104a0d60c4161d702b818ac60c54b75d",
+    "HoneycombCertificate.lean": "272188330dcd74d7aa54d173cf4540b76620fe3f49f7b19054d8d58c961e23a1",
+    "Honeycomb.lean": "afb052e98d0798c511b0a346181fa3ed1c1b242ced93760bdc32986e1801ed45",
+    "WuSeries.lean": "87b6899b4c9622d884f4b8ba495a7b7cfb39c8358c9f119ffba2ac3310f086d8",
+    "HoneycombPaths.lean": "51528495f5efcf0883f2ac0f5556465ec27630b7e01400a46cd7c6ddcbd1cdd9",
+    "HoneycombSeries.lean": "028499b55c84a941dc1d294bd14940722546047bdc9f91a34c9233c90054ae67",
+    "Audit.lean": "dff6a4b7b64003b866b134b0d856b1617d79a75ca6d46d0170c9f512127fa5b2",
+    "verify.py": "0c7a004e251ff851bd473cdd04c450065f706412bf1b62394ffd031a1e5dc738",
+    "generate_tree_data.py": "9dc66aa748b45f2e547bca01c70bbd2a93a499846e7745370048e5c369c95dac"
+  },
+  "axioms": {
+    "A356837.card_portPaths": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "A356837.card_rootPortPaths": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "A356837.pathCount_recurrence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "A356837.pathCount_series": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "regenerated_data_identical": true,
+  "independent_shell_verifier_result_identical": true
+}

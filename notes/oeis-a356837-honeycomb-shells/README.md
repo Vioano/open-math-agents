@@ -38,3 +38,5 @@ Download the unmodified [authors’ ZIP](https://ndownloader.figshare.com/files/
 The script checks SHA-256 1f5d641837c6f2924afaf7d112326f02f4e6df1523d69eabfd3f8ed83fa8aa4d. It reads only honeycombs/dumps/353h.txt, and checks the source table structure, the numerator, the scalar residual at degree 8, and the entire zero vector at degree 9. The authors’ honeycombs/logs/353h.txt includes the same transitions in their separately printed “Minimized rules” table.
 
 The [existing formal proof submission](https://github.com/lefttosolve2/open-math-agents/pull/173022) starts with the seven-term recurrence as the definition of its numerical sequence. That submission proves the corresponding formal power series identity. The geodesic-tree calculation above derives the recurrence for the actual honeycomb's cell distances.
+
+A Lean proof counts every finite path in the 569-state tree by its individual child ports, proves the recurrence for every depth, and derives the generating function. The published geometric correspondence identifies these paths with the honeycomb cells. [Lean sources and reproduction instructions](LEAN.md) · [Kernel audit](lean-verification.json)
