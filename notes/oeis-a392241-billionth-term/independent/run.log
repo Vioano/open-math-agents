@@ -1,0 +1,84 @@
+A392241 independent verification
+December 2, 2026, Asia/Taipei
+
+$ c++ --version
+Apple clang version 21.0.0 (clang-2100.3.34.2)
+Target: arm64-apple-darwin27.0.0
+Thread model: posix
+InstalledDir: /Library/Developer/CommandLineTools/usr/bin
+$ pkg-config --modversion gmpxx
+6.3.0
+
+$ c++ -O3 -std=c++17 -Wall -Wextra -Wno-deprecated-literal-operator solutions/A392241/independent/small-primes.cpp -o /tmp/oeis-392241-small-final-archive $(pkg-config --cflags --libs gmpxx)
+exit 0
+
+$ c++ -O3 -std=c++17 -Wall -Wextra -Wno-deprecated-literal-operator solutions/A392241/independent/large-primes.cpp -o /tmp/oeis-392241-large-final-archive $(pkg-config --cflags --libs gmpxx)
+exit 0
+
+$ /usr/bin/time -l nice -n 10 /tmp/oeis-392241-small-final-archive
+ACCEPT 10003376 rank=10000000
+ACCEPT 100010472 rank=100000000
+ACCEPT 1000032642 rank=1000000000
+N=1000032642 P=15625510 gap=281 step=2 maxLength=986
+p=[2,15625510] groups=1008507 anchors=465242150 raw residue windows=3904982133 peak group=70386 repeated residues=0 exact aliases=0
+      145.97 real       138.86 user         2.32 sys
+          1198211072  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               94276  page reclaims
+                  15  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+              430096  involuntary context switches
+       1032330173245  instructions retired
+        596543677688  cycles elapsed
+          1198228704  peak memory footprint
+exit 0
+
+$ /usr/bin/time -l nice -n 10 /tmp/oeis-392241-large-final-archive
+ACCEPT 10003376 rank=10000000
+ACCEPT 100010472 rank=100000000
+ACCEPT 1000032642 rank=1000000000
+N=1000032642 P=15625511 B=64 primegap=281 maxLength=986 maxHighLength=351 omissionsPerWindow=2 primes=25348174
+length classes=102950 prime windows=24428492
+eligible prime windows=58671 interval pairs=11186400 residue matches=0 exact equalities=0
+        6.83 real         6.65 user         0.10 sys
+           431325184  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               26716  page reclaims
+                   6  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+               10104  involuntary context switches
+        124282869308  instructions retired
+         28713888222  cycles elapsed
+           430736080  peak memory footprint
+exit 0
+
+$ /tmp/oeis-392241-small-final-archive --reinsert 16
+N=100000 P=1562 gap=71 step=2 maxLength=190
+DUPLICATE p=7 starts=3,14 lens=5,3
+exit 2
+
+$ /tmp/oeis-392241-small-final-archive --reinsert 352
+N=100000 P=1562 gap=71 step=2 maxLength=190
+DUPLICATE p=13 starts=3,350 lens=9,3
+exit 2
+
+$ /tmp/oeis-392241-small-final-archive --reinsert 715
+N=100000 P=1562 gap=71 step=2 maxLength=190
+DUPLICATE p=17 starts=11,714 lens=5,2
+exit 2

@@ -1,0 +1,23 @@
+limit 1000032642 omissions 32641 maxstep 2 maxgap 281 maxlen 986
+accepted 10003376 at rank 10000000
+accepted 100010472 at rank 100000000
+accepted 1000032642 at rank 1000000000
+p [2,500016321] centers 640923475 bands 4814325760 overlaps 501678 hashpairs 7817933 matchedhash 0 seconds 186.766
+      198.83 real       188.72 user         3.40 sys
+          1131266048  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               73786  page reclaims
+                  21  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+              767788  involuntary context switches
+       1276576319437  instructions retired
+        807252727760  cycles elapsed
+          1132971208  peak memory footprint

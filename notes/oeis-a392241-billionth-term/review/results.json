@@ -1,0 +1,300 @@
+[
+  {
+    "toggles": [],
+    "brute_disjoint_witness": null,
+    "checker_returncode": 0,
+    "false_negative": false,
+    "output": "limit 716 omissions 30 maxstep 2 maxgap 17 maxlen 39\np [2,358] centers 395 bands 1410 overlaps 75 hashpairs 507 matchedhash 0 seconds 0.000\n"
+  },
+  {
+    "toggles": [
+      16
+    ],
+    "brute_disjoint_witness": {
+      "starts": [
+        3,
+        14
+      ],
+      "lengths": [
+        5,
+        3
+      ]
+    },
+    "checker_returncode": 2,
+    "false_negative": false,
+    "output": "limit 716 omissions 30 maxstep 2 maxgap 17 maxlen 39\nDUPLICATE starts=3,14 lengths=5,3 centre=7,14\n"
+  },
+  {
+    "toggles": [
+      352
+    ],
+    "brute_disjoint_witness": {
+      "starts": [
+        3,
+        350
+      ],
+      "lengths": [
+        9,
+        3
+      ]
+    },
+    "checker_returncode": 2,
+    "false_negative": false,
+    "output": "limit 716 omissions 30 maxstep 2 maxgap 17 maxlen 39\nDUPLICATE starts=3,350 lengths=9,3 centre=13,351\n"
+  },
+  {
+    "toggles": [
+      715
+    ],
+    "brute_disjoint_witness": {
+      "starts": [
+        11,
+        714
+      ],
+      "lengths": [
+        5,
+        2
+      ]
+    },
+    "checker_returncode": 2,
+    "false_negative": false,
+    "output": "limit 716 omissions 30 maxstep 2 maxgap 17 maxlen 39\nDUPLICATE starts=11,714 lengths=5,2 centre=17,714\n"
+  },
+  {
+    "toggles": [
+      55,
+      250,
+      204,
+      135,
+      352,
+      458,
+      143,
+      330
+    ],
+    "brute_disjoint_witness": {
+      "starts": [
+        3,
+        350
+      ],
+      "lengths": [
+        9,
+        3
+      ]
+    },
+    "checker_returncode": 2,
+    "false_negative": false,
+    "output": "limit 716 omissions 30 maxstep 2 maxgap 17 maxlen 39\nDUPLICATE starts=3,350 lengths=9,3 centre=13,351\n"
+  },
+  {
+    "toggles": [
+      343,
+      177,
+      30,
+      377,
+      504,
+      253,
+      437,
+      93
+    ],
+    "brute_disjoint_witness": null,
+    "checker_returncode": 0,
+    "false_negative": false,
+    "output": "limit 716 omissions 30 maxstep 2 maxgap 17 maxlen 39\np [2,358] centers 390 bands 1391 overlaps 72 hashpairs 491 matchedhash 0 seconds 0.000\n"
+  },
+  {
+    "toggles": [
+      253,
+      612,
+      388,
+      171,
+      14
+    ],
+    "brute_disjoint_witness": null,
+    "checker_returncode": 0,
+    "false_negative": false,
+    "output": "limit 716 omissions 30 maxstep 2 maxgap 17 maxlen 39\np [2,358] centers 390 bands 1399 overlaps 73 hashpairs 487 matchedhash 0 seconds 0.000\n"
+  },
+  {
+    "toggles": [
+      58
+    ],
+    "brute_disjoint_witness": null,
+    "checker_returncode": 0,
+    "false_negative": false,
+    "output": "limit 716 omissions 30 maxstep 2 maxgap 17 maxlen 39\np [2,358] centers 394 bands 1407 overlaps 75 hashpairs 505 matchedhash 0 seconds 0.000\n"
+  },
+  {
+    "toggles": [
+      305,
+      326
+    ],
+    "brute_disjoint_witness": null,
+    "checker_returncode": 0,
+    "false_negative": false,
+    "output": "limit 716 omissions 30 maxstep 2 maxgap 17 maxlen 39\np [2,358] centers 393 bands 1396 overlaps 76 hashpairs 504 matchedhash 0 seconds 0.000\n"
+  },
+  {
+    "toggles": [
+      514,
+      312,
+      462
+    ],
+    "brute_disjoint_witness": null,
+    "checker_returncode": 0,
+    "false_negative": false,
+    "output": "limit 716 omissions 30 maxstep 2 maxgap 17 maxlen 39\np [2,358] centers 393 bands 1401 overlaps 74 hashpairs 483 matchedhash 0 seconds 0.000\n"
+  },
+  {
+    "toggles": [
+      517,
+      231
+    ],
+    "brute_disjoint_witness": null,
+    "checker_returncode": 0,
+    "false_negative": false,
+    "output": "limit 716 omissions 30 maxstep 2 maxgap 17 maxlen 39\np [2,358] centers 394 bands 1403 overlaps 75 hashpairs 501 matchedhash 0 seconds 0.000\n"
+  },
+  {
+    "toggles": [
+      426,
+      170
+    ],
+    "brute_disjoint_witness": null,
+    "checker_returncode": 0,
+    "false_negative": false,
+    "output": "limit 716 omissions 30 maxstep 2 maxgap 17 maxlen 39\np [2,358] centers 394 bands 1401 overlaps 75 hashpairs 507 matchedhash 0 seconds 0.000\n"
+  },
+  {
+    "toggles": [
+      584,
+      87,
+      33
+    ],
+    "brute_disjoint_witness": null,
+    "checker_returncode": 0,
+    "false_negative": false,
+    "output": "limit 716 omissions 30 maxstep 2 maxgap 17 maxlen 39\np [2,358] centers 393 bands 1399 overlaps 71 hashpairs 479 matchedhash 0 seconds 0.000\n"
+  },
+  {
+    "toggles": [
+      232
+    ],
+    "brute_disjoint_witness": null,
+    "checker_returncode": 0,
+    "false_negative": false,
+    "output": "limit 716 omissions 30 maxstep 2 maxgap 17 maxlen 39\np [2,358] centers 394 bands 1408 overlaps 75 hashpairs 507 matchedhash 0 seconds 0.000\n"
+  },
+  {
+    "toggles": [
+      237,
+      190,
+      448,
+      152,
+      424
+    ],
+    "brute_disjoint_witness": null,
+    "checker_returncode": 0,
+    "false_negative": false,
+    "output": "limit 716 omissions 30 maxstep 2 maxgap 17 maxlen 39\np [2,358] centers 391 bands 1393 overlaps 74 hashpairs 490 matchedhash 0 seconds 0.000\n"
+  },
+  {
+    "toggles": [
+      118,
+      608,
+      531,
+      564,
+      488
+    ],
+    "brute_disjoint_witness": null,
+    "checker_returncode": 0,
+    "false_negative": false,
+    "output": "limit 716 omissions 30 maxstep 2 maxgap 17 maxlen 39\np [2,358] centers 391 bands 1383 overlaps 76 hashpairs 501 matchedhash 0 seconds 0.000\n"
+  },
+  {
+    "toggles": [
+      250,
+      91
+    ],
+    "brute_disjoint_witness": null,
+    "checker_returncode": 0,
+    "false_negative": false,
+    "output": "limit 716 omissions 30 maxstep 2 maxgap 17 maxlen 39\np [2,358] centers 394 bands 1405 overlaps 73 hashpairs 485 matchedhash 0 seconds 0.000\n"
+  },
+  {
+    "toggles": [
+      708,
+      648
+    ],
+    "brute_disjoint_witness": null,
+    "checker_returncode": 0,
+    "false_negative": false,
+    "output": "limit 716 omissions 30 maxstep 2 maxgap 17 maxlen 39\np [2,358] centers 394 bands 1405 overlaps 75 hashpairs 507 matchedhash 0 seconds 0.000\n"
+  },
+  {
+    "toggles": [
+      44,
+      87
+    ],
+    "brute_disjoint_witness": null,
+    "checker_returncode": 0,
+    "false_negative": false,
+    "output": "limit 716 omissions 30 maxstep 2 maxgap 17 maxlen 39\np [2,358] centers 393 bands 1406 overlaps 74 hashpairs 506 matchedhash 0 seconds 0.000\n"
+  },
+  {
+    "toggles": [
+      120,
+      232
+    ],
+    "brute_disjoint_witness": null,
+    "checker_returncode": 0,
+    "false_negative": false,
+    "output": "limit 716 omissions 30 maxstep 2 maxgap 17 maxlen 39\np [2,358] centers 395 bands 1413 overlaps 75 hashpairs 519 matchedhash 0 seconds 0.000\n"
+  },
+  {
+    "toggles": [
+      205,
+      637,
+      340
+    ],
+    "brute_disjoint_witness": null,
+    "checker_returncode": 0,
+    "false_negative": false,
+    "output": "limit 716 omissions 30 maxstep 2 maxgap 17 maxlen 39\np [2,358] centers 393 bands 1388 overlaps 74 hashpairs 502 matchedhash 0 seconds 0.000\n"
+  },
+  {
+    "toggles": [
+      235,
+      614,
+      332,
+      542,
+      698,
+      583,
+      570,
+      590
+    ],
+    "brute_disjoint_witness": null,
+    "checker_returncode": 0,
+    "false_negative": false,
+    "output": "limit 716 omissions 30 maxstep 2 maxgap 17 maxlen 39\np [2,358] centers 386 bands 1379 overlaps 76 hashpairs 504 matchedhash 0 seconds 0.000\n"
+  },
+  {
+    "toggles": [
+      333,
+      427
+    ],
+    "brute_disjoint_witness": null,
+    "checker_returncode": 0,
+    "false_negative": false,
+    "output": "limit 716 omissions 30 maxstep 2 maxgap 17 maxlen 39\np [2,358] centers 394 bands 1404 overlaps 75 hashpairs 507 matchedhash 0 seconds 0.000\n"
+  },
+  {
+    "toggles": [
+      130,
+      120
+    ],
+    "brute_disjoint_witness": null,
+    "checker_returncode": 0,
+    "false_negative": false,
+    "output": "limit 716 omissions 30 maxstep 2 maxgap 17 maxlen 39\np [2,358] centers 396 bands 1414 overlaps 75 hashpairs 518 matchedhash 0 seconds 0.000\n"
+  }
+]
