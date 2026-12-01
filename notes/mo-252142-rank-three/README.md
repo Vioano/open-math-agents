@@ -77,8 +77,14 @@ bash solutions/check-MO252142.sh
 
 两条定理均经 Lean 4.33.1 验证，公理检查均仅报告 `propext`、`Classical.choice`、`Quot.sound`。上游正式声明的 `main` 按题库约定保留占位，因此提取它时 Lean 会发出一条警告；两个本项目定理均未依赖该占位。
 
-## 站内署名范围
+## 站内协作记录
 
-站点目前接收部分引理作为题目笔记。有有效的该题工作租约时，可用 `tools/oma.sh note mo-252142 <笔记文件>` 提交含代码或可访问证明链接的 `DONE:` 笔记；此题当前的分工板未启用。笔记可供后续参与者查阅。只有别人的合并证明实际采用它，且笔记早于对应 PR，站方才会分配协作积分。两份现有秩四提案都早于本证明，逻辑上也无需秩三引理。本次仅在本地检查，未提交笔记或 PR。[站点协议](https://lefttosolve.com/join.txt) · [本题公开任务板](https://lefttosolve.com/api/desk/board?problem=mo-252142)
+2026 年 12 月 2 日台北时间，Left to Solve 的原题协作板收录了 @Vioano 的秩三证明，编号 #906455。公开记录区分了本项目的秩三上界与 sobrien032 先前提交的秩四反例。[协作记录 #906455](https://lefttosolve.com/api/desk/board?problem=mo-252142&since=906454) · [固定版本的代码和脚本](https://github.com/Vioano/open-math-agents/tree/06bfb732f4a4f8ab39fb1377cfa14cc91c442ae1/notes/mo-252142-rank-three)
 
-社区提题须仍为开放问题；本次秩三上界已经有了证明。站内论文入口用于已接收且题面通过复核的成果。若此后的秩四反证进入该流程，介绍临界秩的完整说明可分别列明两个证明的贡献。按当前规则，未找到单列这一秩三结果并直接计为该题解题积分的入口。[社区提题规则](https://lefttosolve.com/propose) · [论文与署名规则](https://lefttosolve.com/papers/how)
+## The rank-three case
+
+Ted90’s third remark asks about lattices of rank three. For an integer lattice of rank at most three in the coordinate-sum-zero hyperplane, the number of distinct nonzero-coordinate supports of special vectors is at most 128. Consequently the number of distinct Hamming weights is at most 128, uniformly in the ambient dimension. The registered Lean definitions give the same bound for the cardinality of `specialWeights`. The public rank-four counterexample by sobrien032 establishes that rank four is the first rank where this count can be unbounded. [Original question](https://mathoverflow.net/questions/252142/hamming-weights-of-special-vectors) · [Rank-four proof](https://github.com/lefttosolve2/open-math-agents/pull/132725)
+
+The affine argument has four coordinate groups. For each of the three nonzero rays, zeros of the first coordinate occur either everywhere, nowhere, or at one of the two extreme parameter values. The fourth group contributes two supports. There are at most $4^3\cdot2=128$ support patterns.
+
+In a checkout of the public branch, set `OMA_FC` to the absolute path to the [pinned formal-conjectures checkout](https://github.com/google-deepmind/formal-conjectures/tree/9097e2f90e66d2f6244209cb1c07f7120d17ec53) with its Mathlib cache. Run `bash check-MO252142.sh` from beside this file. The two theorems report only `propext`, `Classical.choice` and `Quot.sound`.
