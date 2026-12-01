@@ -1,0 +1,5 @@
+k = 13999527
+zero ordinate = [6820051.8909855008717960249913 +/- 1.94e-23]
+smooth count minus k = [1.004137938738851370382 +/- 5.02e-22]
+floor(smooth count) - k + 1 = 2
+ordinate minus Lambert W threshold = [0.453979816404752104601 +/- 2.55e-22]
