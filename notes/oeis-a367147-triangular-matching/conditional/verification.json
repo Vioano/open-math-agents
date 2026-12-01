@@ -1,0 +1,27 @@
+{
+  "classification": "conditional addendum",
+  "theorem": "OpenMath.A367147.conditional_matching",
+  "hypothesis": "Nonempty OpenMath.A367147.FromElser.Construction",
+  "conclusion": "type_of% @OMA.S_oeis_a367147.main",
+  "explicit_conclusion": "∃ f : OMA.S_oeis_a367147.Index ≃ OMA.S_oeis_a367147.Index, ∀ p, OMA.S_oeis_a367147.cost p (f p) ≤ (1 : ℝ) / 2",
+  "lean": "4.33.1",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "statement_sha256": "20c2e6b0ee7d568121130d0f9e40842a1bf6654c94215cdadfd3037f12de330b",
+  "proof_sha256": "d1d3faf1037c5a7cef48c403c99ee568dcc129e7152b446caf0e9068492bb70b",
+  "proof_bytes": 26044,
+  "standalone_lean_files": 1,
+  "opening_import": "OMAStatements.S_oeis_a367147",
+  "local_kernel_result": "accepted conditional implication; fresh-process exact-type recheck passed",
+  "elapsed_s": 6.1,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "date_utc": "2026-12-01T23:39:59Z",
+  "stock_reduction_lint": [
+    "declare 2 to 4 hypotheses `def H1 : Prop := …`, `def H2 : Prop := …` (numbered from 1, no gaps)",
+    "only the H definitions may be declared (lemmas are fine): Tiles, blueMap, redMap, phase, angle"
+  ],
+  "remaining_formalization": "Construct the geometric input from the published Elser packing and coloring construction."
+}
