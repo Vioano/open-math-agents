@@ -1,0 +1,4 @@
+matched all 384 directed neighbors against the supplied statement
+fan verified: 50 rays, 144 paired walls, 96 cones, 96 supporting facets, 4560 exact pair intersections
+quotient verified: 96 states of degree four, 192 unoriented voltage edges
+
