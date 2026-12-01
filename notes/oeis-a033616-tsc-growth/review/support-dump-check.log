@@ -1,0 +1,10 @@
+{
+  "edge_inequalities": 36864,
+  "descent_rows": 143521,
+  "all_descent_targets_present_and_decreasing": true,
+  "anchors": 1445,
+  "tight_anchor_label_witnesses": 138720,
+  "translation_walks": 50,
+  "histogram_matches_independent_Bellman_run": true,
+  "finite_affine_evaluation_absolute_bound": 372
+}
