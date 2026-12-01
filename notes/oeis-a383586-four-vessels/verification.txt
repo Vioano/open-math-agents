@@ -1,0 +1,17 @@
+A383586. Local exact-computation receipts, 2026-12-02 Asia/Taipei.
+
+Pinned input from Karl Desfontaines: 2a3dcf3c5964b046af0e660cdfc120b5c2bfa50e8cac70c320b9813d4ae4e6b4
+New extension, 31803 lines: 3f5e67c3b50d57aaba9500fb1d5caca8134dbec19fd830c32b0b21e49c609222
+Eight infinity-family triples: 26a70f322b5b743fd111e26f347c28073ca506b8baa50eb60724bb251b42e8dd
+
+verify_finite.py /tmp/pour-original.txt extension.tsv /tmp/pour-lower
+tail normals 7395 modular entries 27516795
+rows 54487 failures 0 seconds 56.3468
+
+/tmp/pour-families 54491 10 families/triples.tsv /tmp/pour-uncovered.tsv
+families 8 remaining intervals 0 maximum none
+/tmp/pour-uncovered.tsv had 0 bytes.
+
+The eleven exact diameters and the cumulative counts for each depth appear in endpoints/layers.csv.
+At total 17496 the first full layer was 10, covering 37224262153 of 37224262153 sorted states.
+There were 37217733468 reachable within 9 moves.
