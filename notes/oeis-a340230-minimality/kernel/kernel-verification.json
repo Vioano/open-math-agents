@@ -1,0 +1,32 @@
+{
+  "theorem": "A340230.exact_minimum",
+  "type": "IsLeast {m : ℕ | 1 ≤ m ∧ OMA.S_oeis_a340230.Good 7 m} 213536830501",
+  "site_type_check": "example : type_of% @OMA.S_oeis_a340230.main := A340230.exact_minimum",
+  "local_kernel_result": "accepted",
+  "lean": "4.33.1",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "root_compiled_utc": "2026-12-01T22:58:23Z",
+  "fresh_isolated_import_utc": "2026-12-01T22:58:24Z",
+  "source_bundle": {
+    "name": "A340230-lean-sources.tar.gz",
+    "lean_sources": 396,
+    "byte_size": 775964,
+    "sha256": "ec9ad15000f34fd53e6f2ca39e4529389dc78806b74443cc213962230cd582ad"
+  },
+  "root_lean_sha256": "6e3f26482688b335eb61c7c85b1f187778144435c8aed017e5f29d98a60e6eda",
+  "root_olean_sha256": "a64cdaa820711fe614197d2c9839bd440768925b084a242dc2d2ebe9999dee52",
+  "isolated_root_olean_sha256": "a64cdaa820711fe614197d2c9839bd440768925b084a242dc2d2ebe9999dee52",
+  "checks": [
+    "Compiled the unconditional root from local kernel-checked dependency objects.",
+    "Compiled the unconditional root again from the source package with 395 local dependency objects in a separate search directory.",
+    "Imported that result in a fresh Lean process, checked its type against the exact site statement, and printed its axioms.",
+    "Replayed two small targets from the source package without local dependency objects.",
+    "Read back the SHA-256 checksums of all 398 listed source and replay files in the archive."
+  ],
+  "scope": "The complete result was checked in multiple Lean modules. This receipt records local verification. A single source-only cold replay of all modules was not separately timed. The complete result has not passed the Left to Solve single-file checker as a site submission."
+}
